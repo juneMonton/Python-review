@@ -1,0 +1,1 @@
+text=print(input("Write Anything here: ").replace(" ","..."))
