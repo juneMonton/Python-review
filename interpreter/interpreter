@@ -1,0 +1,29 @@
+def main():
+    interpreter=expression(input("Expression:"))
+    x=float(interpreter[0])
+    y=interpreter[1]
+    z=float(interpreter[2])
+    if y=="+":
+        print(round(x+z,1))
+    elif y=="-":
+        print(round(x-z,1))
+    elif y=="*":
+        print(round(x*z,1))
+    elif y=="/":
+        if z!=0:
+            print(round(x/z,1))
+        else:
+            print("it can't be 0")
+    else:
+        print("enter a valid expression")
+
+
+
+
+def expression(exp):
+    return exp.split(" ")
+    
+
+main()
+
+    
